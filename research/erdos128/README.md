@@ -14,6 +14,9 @@ full-target proof submission is made. Novelty and priority are not established.*
   [Receipt](vega-local-receipt.json).
 - [Reduction audit and remaining work](reduction-audit.md): distinguishes
   accepted steps, other contributors' pending proofs, and open cases.
+- [Three-color strategy audit](three-color-strategy-audit.md): an exact
+  66-vertex obstruction to a proposed selection rule, checked by integer
+  enumeration and CP-SAT. This is computational research, not a Lean theorem.
 
 The density work develops @iskamag's independent-neighborhood induction from
 [PR #10355](https://github.com/lefttosolve2/open-math-agents/pull/10355).

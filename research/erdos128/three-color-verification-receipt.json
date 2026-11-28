@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-28",
+  "kind": "integer-enumerated strategy obstruction with independent integer optimization",
+  "lean_checked": false,
+  "full_H3_proved": false,
+  "fixed_rule_minimum": 88,
+  "true_half_minimum": 72,
+  "actual_graph_order": 66,
+  "half_size": 33,
+  "all_colorings_B3_minimum": 88,
+  "all_colorings_up_to_permutation": 7,
+  "strong_rule_finite_samples": 666,
+  "files": {
+    "three_color_search.py": {
+      "bytes": 11573,
+      "sha256": "f5d39bee9519cfe4ca8c942608cfdbc0bc610a166ca3ceaa856f43013e0e6542"
+    },
+    "three_color_exact.py": {
+      "bytes": 8537,
+      "sha256": "fcc618966d755c83af6c0c2337268f61c23dd37d1c0d931129fccc7155ab659e"
+    },
+    "three_color_solver_check.py": {
+      "bytes": 6174,
+      "sha256": "fa316d633960d1b91c722175aa4f3290e320c3500f0816d838d4af3065f8c5e7"
+    },
+    "three-color-66-exact.json": {
+      "bytes": 3369,
+      "sha256": "a256a98fa065594a1aadc3679cb2135fc82e150fe8258aa92c996665a14da6dd"
+    },
+    "three-color-66-solver-check.json": {
+      "bytes": 8842,
+      "sha256": "193598485e99958fef438f31c0f398867336ccf6305056766f528e9c9892299b"
+    },
+    "three-color-oracle-checks.json": {
+      "bytes": 2023,
+      "sha256": "e8fbe0a82e497bdf58a8d772e0b1ce9272d54f96c61491fdcbe01a9d7e7a39e8"
+    },
+    "three-color-search-summary.json": {
+      "bytes": 52445,
+      "sha256": "d84dc6bcaf1ecba3eb8526ab53571bdb8388e4ca5dd80d67656885cf50049828"
+    },
+    "three-color-strategy-audit.md": {
+      "bytes": 7745,
+      "sha256": "1d14a8d09f389ddff83beff46b088b25386ba83d573a84970493e7c1d93fbc3f"
+    }
+  }
+}

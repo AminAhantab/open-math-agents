@@ -1,0 +1,279 @@
+{
+  "status": "EXACT_RULE_FAILURE",
+  "n": 11,
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      10
+    ]
+  ],
+  "colors": [
+    0,
+    1,
+    2,
+    0,
+    1,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2
+  ],
+  "integer_weights": [
+    8,
+    6,
+    8,
+    8,
+    8,
+    3,
+    8,
+    1,
+    5,
+    3,
+    8
+  ],
+  "total_weight": 66,
+  "selection_denominator": 132,
+  "objective_denominator": 17424,
+  "B3": [
+    {
+      "numerator": 352,
+      "selection_numerators": [
+        0,
+        12,
+        16,
+        0,
+        16,
+        0,
+        16,
+        0,
+        0,
+        6,
+        0
+      ],
+      "vertices_checked": 68,
+      "normalized_exact": "2/99",
+      "normalized_decimal": 0.020202020202020204
+    },
+    {
+      "numerator": 352,
+      "selection_numerators": [
+        16,
+        0,
+        16,
+        16,
+        0,
+        6,
+        0,
+        2,
+        10,
+        0,
+        0
+      ],
+      "vertices_checked": 56,
+      "normalized_exact": "2/99",
+      "normalized_decimal": 0.020202020202020204
+    },
+    {
+      "numerator": 352,
+      "selection_numerators": [
+        16,
+        0,
+        0,
+        16,
+        16,
+        6,
+        6,
+        0,
+        0,
+        6,
+        0
+      ],
+      "vertices_checked": 214,
+      "normalized_exact": "2/99",
+      "normalized_decimal": 0.020202020202020204
+    }
+  ],
+  "N3": {
+    "numerator": 352,
+    "selection_numerators": [
+      0,
+      12,
+      16,
+      0,
+      16,
+      0,
+      16,
+      0,
+      0,
+      6,
+      0
+    ],
+    "vertex": 0,
+    "color": 1,
+    "normalized_exact": "2/99",
+    "normalized_decimal": 0.020202020202020204
+  },
+  "global": {
+    "numerator": 288,
+    "selection_numerators": [
+      0,
+      12,
+      16,
+      16,
+      0,
+      0,
+      16,
+      0,
+      0,
+      6,
+      0
+    ],
+    "vertices_checked": 2655,
+    "normalized_exact": "2/121",
+    "normalized_decimal": 0.01652892561983471
+  },
+  "family_numerator": 352,
+  "family_excess_integer": 176,
+  "global_margin_integer": 3024,
+  "independence_mass": 25,
+  "independence_witness_mask": 425,
+  "density_numerator": 744,
+  "min_degree_mass": 22,
+  "degrees": [
+    22,
+    25,
+    22,
+    22,
+    22,
+    22,
+    22,
+    25,
+    25,
+    22,
+    22
+  ],
+  "bipartite_deletion_numerator": 144,
+  "bipartition_mask": 492,
+  "twin_classes": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      9
+    ],
+    [
+      10
+    ]
+  ],
+  "conditions": {
+    "alpha_below_two_fifths": true,
+    "density_above_three_twentyfifths": true,
+    "density_below_upper_cutoff": true,
+    "min_degree_at_most_one_third": true,
+    "deletion_above_37_1250": true
+  }
+}

@@ -1,0 +1,729 @@
+{
+  "B3": [
+    {
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        0,
+        6,
+        8,
+        0,
+        3,
+        0,
+        8,
+        0,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        8,
+        0,
+        8,
+        3,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        8
+      ]
+    },
+    {
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        4,
+        6,
+        0,
+        1,
+        8,
+        3,
+        8,
+        0,
+        0,
+        3,
+        0
+      ]
+    }
+  ],
+  "N3": {
+    "edges": 88,
+    "half": [
+      8,
+      0,
+      8,
+      8,
+      0,
+      3,
+      0,
+      1,
+      5,
+      0,
+      0
+    ],
+    "base_vertex": 4,
+    "independent_extension": [
+      0,
+      3,
+      5,
+      8
+    ],
+    "coloring": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2
+    ]
+  },
+  "global": {
+    "status": "OPTIMAL",
+    "edges": 72,
+    "lower_bound": 72,
+    "half": [
+      0,
+      0,
+      8,
+      8,
+      0,
+      3,
+      8,
+      1,
+      5,
+      0,
+      0
+    ]
+  },
+  "colorings_up_to_permutation": 7,
+  "minimum_color_class_size": 16,
+  "all_coloring_B3": [
+    {
+      "coloring": [
+        2,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "pair_minima": [
+        88,
+        88,
+        88
+      ]
+    },
+    {
+      "coloring": [
+        2,
+        0,
+        0,
+        2,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "pair_minima": [
+        88,
+        88,
+        88
+      ]
+    },
+    {
+      "coloring": [
+        2,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "pair_minima": [
+        88,
+        88,
+        88
+      ]
+    },
+    {
+      "coloring": [
+        2,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "pair_minima": [
+        88,
+        88,
+        88
+      ]
+    },
+    {
+      "coloring": [
+        2,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "pair_minima": [
+        88,
+        88,
+        88
+      ]
+    },
+    {
+      "coloring": [
+        2,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "pair_minima": [
+        88,
+        88,
+        88
+      ]
+    },
+    {
+      "coloring": [
+        2,
+        0,
+        1,
+        2,
+        0,
+        2,
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "pair_minima": [
+        88,
+        88,
+        88
+      ]
+    }
+  ],
+  "all_coloring_B3_solver_checks": [
+    {
+      "allowed": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        8,
+        0,
+        0,
+        8,
+        5,
+        3,
+        0,
+        1,
+        5,
+        3,
+        0
+      ]
+    },
+    {
+      "allowed": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8,
+        10
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        4,
+        0,
+        8,
+        7,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        8
+      ]
+    },
+    {
+      "allowed": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        0,
+        6,
+        8,
+        0,
+        8,
+        0,
+        8,
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "allowed": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        10
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        5,
+        0,
+        8,
+        8,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        6
+      ]
+    },
+    {
+      "allowed": [
+        1,
+        2,
+        4,
+        6,
+        9,
+        10
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        0,
+        6,
+        0,
+        0,
+        8,
+        0,
+        8,
+        0,
+        0,
+        3,
+        8
+      ]
+    },
+    {
+      "allowed": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        8,
+        10
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        8,
+        0,
+        8,
+        3,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        8
+      ]
+    },
+    {
+      "allowed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        5,
+        0,
+        0,
+        6,
+        8,
+        3,
+        8,
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "allowed": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        0,
+        6,
+        8,
+        0,
+        8,
+        0,
+        3,
+        0,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "allowed": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        3,
+        0,
+        8,
+        8,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        8
+      ]
+    },
+    {
+      "allowed": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8,
+        10
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        0,
+        6,
+        8,
+        0,
+        3,
+        0,
+        8,
+        0,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "allowed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        4,
+        6,
+        0,
+        1,
+        8,
+        3,
+        8,
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "allowed": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        0,
+        6,
+        8,
+        0,
+        3,
+        0,
+        8,
+        0,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "allowed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        4,
+        0,
+        0,
+        7,
+        8,
+        3,
+        8,
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "allowed": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        9,
+        10
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        0,
+        6,
+        5,
+        0,
+        8,
+        0,
+        8,
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "allowed": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "status": "OPTIMAL",
+      "edges": 88,
+      "lower_bound": 88,
+      "half": [
+        8,
+        0,
+        0,
+        8,
+        0,
+        3,
+        5,
+        1,
+        5,
+        3,
+        0
+      ]
+    }
+  ],
+  "neighborhood_any_independent": {
+    "edges": 72,
+    "half": [
+      8,
+      0,
+      0,
+      0,
+      8,
+      3,
+      0,
+      1,
+      5,
+      0,
+      8
+    ],
+    "base_vertex": 6,
+    "independent_extension": [
+      4,
+      5
+    ],
+    "coloring": null
+  },
+  "neighborhood_after_recoloring": {
+    "edges": 72,
+    "half": [
+      0,
+      0,
+      8,
+      8,
+      0,
+      3,
+      8,
+      1,
+      5,
+      0,
+      0
+    ],
+    "base_vertex": 4,
+    "independent_extension": [
+      4,
+      5,
+      6,
+      9
+    ],
+    "coloring": [
+      2,
+      0,
+      0,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      0
+    ]
+  },
+  "scope": "Finite strategy obstruction, not a counterexample to sparse halves; not Lean checked."
+}
