@@ -1,0 +1,61 @@
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1596:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1596:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1596:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1637:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1637:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1637:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1642:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1642:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1697:35: warning: Variable name `hMgt` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hMgt
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1728:77: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1732:83: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1752:83: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1758:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1762:93: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1728:77: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1732:83: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1895:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/Users/aminahantab/repos/openproblems/research/erdos128/Erdos128CubicDensityCertificate.lean:1895:41: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos128CubicDensity.counterexample_density_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos128CubicDensity.counterexample_density_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos128CubicDensity.sparse_half_of_density_le_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos128CubicDensity.sparse_half_of_density_le_1869_20000' depends on axioms: [propext, Classical.choice, Quot.sound]

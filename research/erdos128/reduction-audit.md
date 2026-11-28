@@ -6,7 +6,8 @@ The results here are partial. Mathematical novelty has not been established.
 ## What the website actually contains
 
 The [live reduction tree](https://lefttosolve.com/p/Erdos128.erdos_128) had 22
-steps: seven marked proved and fifteen marked open. These are overlapping
+steps: **eight marked proved and fourteen marked open** at the latest refresh
+(initially seven and fifteen). These are overlapping
 branches and intermediate nodes, not fifteen independent problems that must all
 be solved. The snapshot is saved in `reduction-tree-snapshot.json`.
 
@@ -17,7 +18,7 @@ Write `n = |V|`, `m = e(G)`, `δ` for minimum degree and `α` for independence n
 | `R1.H1` | `m ≥ n²/5` | Proved; its two children are also proved |
 | `R1.H2.R1.H1` | `n²/12 < m ≤ 3n²/20` | Open; overlaps the stronger lower-density results in R2 |
 | `R1.H2.R1.H2.R1.H1` | Upper-middle range with `α ≥ 2n/5` | Proved |
-| `R1.H2.R1.H2.R1.H2` | Upper-middle range with `δ ≥ 5n/14` and `α < 2n/5` | Open on site; proof PR #7080 is already pending |
+| `R1.H2.R1.H2.R1.H2` | Upper-middle range with `δ ≥ 5n/14` and `α < 2n/5` | Now marked proved; PR #7080 supplied the bridge |
 | `R1.H2.R1.H2.R1.H3` | Upper-middle range with `δ < 5n/14`, `α < 2n/5` | Open |
 | `R2.H1` | The remaining `δ ≥ 5n/14` case | Proved by its two proved children |
 | `R2.H2` | The remaining `n/3 < δ < 5n/14` case | Open on site; a complete pair of pending child proofs passes our local checks |
@@ -40,7 +41,9 @@ Their conjunction proves `R2.H2`; `R2.H3` is still necessary for the parent theo
 
 The apparent bridge from the proved R2 band to the open R1 minimum-degree leaf
 is already exactly the subject of [PR #7080](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/7080).
-The lease endpoint reported `proof_pending`, so we did not duplicate it.
+The lease endpoint initially reported `proof_pending`, so we did not duplicate it.
+The latest refresh now marks that step proved. PRs #10307, #10325 and #10355
+remain open at their audited source commits.
 
 **A brief-generation pitfall:** deep step briefs can say a result is already
 proved in the literature because `lib/pack.ts` falls back to kind `known` when
@@ -50,6 +53,20 @@ the minimum-degree theorem. The
 [2024 Vega abstract](https://www.lawcg.mat.br/lawcg24/LAWCG2024-annals.pdf#page=42)
 and [Bispo thesis record](https://teses.usp.br/teses/disponiveis/45/45134/tde-21082025-115625/en.html)
 describe partial results, not a proof of the entire sparse-half conjecture.
+
+## Stronger follow-up: a cubic potential
+
+The latest complete certificate is `Erdos128CubicDensityCertificate.lean`.
+It proves the general sparse-half conclusion for
+`m/n² ≤ (14163-√33159529)/89920 ≈ 0.09346718057`, including the rational subcase
+`m/n² ≤ 0.09345`. All four final declarations pass the kernel with the three
+permitted axioms. See [the proof explanation](cubic-potential-proof.md) and
+`cubic-verification-receipt.json`.
+
+The proof replaces the earlier quadratic first piece by a cubic, certifies nine
+polynomial inequalities on eighty rational cells, and handles odd order exactly.
+It develops @iskamag's neighborhood-deletion induction and our degree-moment
+argument. The earlier theorem below remains valid but is superseded by this bound.
 
 ## A degree-moment improvement for the full graph problem
 
@@ -124,8 +141,8 @@ Receipt: `vega-local-receipt.json`.
 2. **Degree moments applied after the potential:** succeeded, giving the density
    polynomial above. Retaining the degree variance may help a further case split.
 3. **Optimize the potential itself:** numerical grid probes reach approximately
-   `0.0935748` at full order. This is not a bound we proved. Interpolation, continuum
-   degree values, and finite-order rounding still need certificates.
+   `0.0935748` at full order, still unproved. A different cubic/quadratic candidate
+   has now been fully certified and yields the `0.09346718` density cutoff above.
 4. **Increase the second piece's linear coefficient:** fails. For the existing
    piece `Q(u)=0.02005+0.083u+u²/8`, the relevant separator condition is exactly
    `(u-0.34)²/8 ≥ 0`. Increasing the linear coefficient while matching the pieces
@@ -148,8 +165,8 @@ Receipt: `vega-local-receipt.json`.
     main reduction. The new density/variance constraints and the `D₂ > 37n²/1250`
     condition from #10355 can constrain searches, but do not prove impossibility.
 
-The earlier restricted Cayley-family results remain in `README.md`. They do not
-replace these missing general-graph steps.
+The earlier restricted Cayley-family investigations do not replace these missing
+general-graph steps.
 
 ## Reproduction
 
