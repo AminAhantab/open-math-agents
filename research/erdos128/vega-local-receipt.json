@@ -1,0 +1,16 @@
+{
+  "status": "kernel_accepted",
+  "scope": "local weighted Vega region; all five central weights at least 1/6",
+  "exact_target_bridge": true,
+  "sha256": "c17b710e376719ed83350a6cd1be3cfdcba271119da54799c425d0c6e32696c3",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean": "4.33.1",
+  "pinned_formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "novelty": "not established",
+  "whole_H1_proved": false,
+  "whole_prize_problem_proved": false
+}

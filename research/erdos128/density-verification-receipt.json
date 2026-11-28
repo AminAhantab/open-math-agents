@@ -1,0 +1,27 @@
+{
+  "status": "kernel_accepted",
+  "exit_code": 0,
+  "file": "Erdos128DensityCertificate.lean",
+  "sha256": "454723d16d60d185bef9d7c04c7281af05523b20694935dc425bab19e831467d",
+  "theorems": [
+    "Erdos128DensityIncrement.counterexample_density_polynomial",
+    "Erdos128DensityIncrement.counterexample_density_sqrt",
+    "Erdos128DensityIncrement.sparse_half_of_density_le_root",
+    "Erdos128DensityIncrement.sparse_half_of_density_le_1861_20000"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean": "4.33.1",
+  "pinned_formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "reused_potential_source": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10355",
+  "reused_potential_commit": "09fefbae5281b39bbb8a0f193b4856677bc5db02",
+  "reused_potential_author": "iskamag",
+  "scope": "All triangle-free graphs of edge density at most (59-sqrt(581))/375; whole conjecture remains open",
+  "whole_prize_problem_proved": false,
+  "novelty": "not established",
+  "official_main_target_submitted": false,
+  "log": "density-standalone-check.log"
+}

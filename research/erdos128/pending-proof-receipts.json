@@ -1,0 +1,36 @@
+[
+  {
+    "pr": 10307,
+    "sha256": "f59dee9721f7576e26656f818655f541cc737bb916a522126ccc979fec9732f3",
+    "source": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10307",
+    "status": "kernel_accepted",
+    "exit_code": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "audit_log": "pending-pr-10307-check.log",
+    "pinned_formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "lean": "4.33.1",
+    "site_status": "pending; not merged",
+    "statement_note": "Exact OMA.solution target from merged reduction R2.H2.R3; this is not the whole prize problem"
+  },
+  {
+    "pr": 10325,
+    "sha256": "732f0b5b5d4e97c651e856002e83c9d369bda9f055e2ee74ba3d03cb728535aa",
+    "source": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10325",
+    "status": "kernel_accepted",
+    "exit_code": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "audit_log": "pending-pr-10325-check.log",
+    "pinned_formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "lean": "4.33.1",
+    "site_status": "pending; not merged",
+    "statement_note": "Exact OMA.solution target from merged reduction R2.H2.R3; this is not the whole prize problem"
+  }
+]

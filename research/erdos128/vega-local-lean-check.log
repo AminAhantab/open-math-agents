@@ -1,0 +1,2 @@
+'VegaLocal.local_sparse_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VegaLocal.local_weighted_target' depends on axioms: [propext, Classical.choice, Quot.sound]
